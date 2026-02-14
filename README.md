@@ -50,11 +50,13 @@ I’m a passionate and self-driven developer who loves building modern web appli
 ---
 
 ## 🚀 My Projects
-- **ShopSparks** – A full-stack food ordering website with secure auth & Stripe payments  
-- **JobPortal** – A student recruiter platform with real-time job applications  
-- **LinkedIn Clone** – Social platform with posts, likes, and comments using MERN stack  
-- **Instagram Clone** – Real-time chat, stories, and notifications using MERN & Socket.io  
-
+- Reportcard-applet :-using java libaries and packages-:https://github.com/Kundan62065/Reportcard-app
+- Crowdfunding Dapp:-using solidity and Blockchain-https://github.com/Kundan62065/crowdfunding-dapp
+- Leetcode predictor:-built using java script-https://leetcode-silk.vercel.app
+- Paste app:-using react and frontend project-https://paste-app-phi-three.vercel.app
+- Mern-jwt_notes app:-using jwt auth,outh 25 and some simple application on notes-https://mern-jwt-notes-app.vercel.app/
+- Ecommerence-miniekart:-using full stack development, concept of multer, cloudinary,jwt,oauth,razorpay,nodemailer,and many more concept used to develop a fully e commerence website -https://mini-ekart-app-wv57.vercel.app/
+- 
 ---
 
 ## 🤝 Let’s Connect
